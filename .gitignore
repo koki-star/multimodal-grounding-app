@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node and Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model caches, uploads and recordings
+.cache/
+models/
+uploads/
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+
+# iCloud duplicate copies
+* 2
+* 2.*
+* 3
+* 3.*
